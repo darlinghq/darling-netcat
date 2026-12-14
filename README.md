@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/netcat/tree/netcat-49.40.1
+https://github.com/apple-oss-distributions/netcat/tree/netcat-56
 
 ## Updating Source
 
